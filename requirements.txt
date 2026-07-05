@@ -1,0 +1,14 @@
+google-genai
+python-dotenv
+python-docx
+
+playwright
+pytest
+pytest-playwright
+
+markdown
+
+requests
+
+black
+isort
